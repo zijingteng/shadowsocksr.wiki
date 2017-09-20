@@ -48,7 +48,7 @@ bash initcfg.sh
 <p>####使用配置文件运行####</p>
 <p>如果你的ss目录是<code>~/shadowsocksr</code>，进入这里<br>
 修改<code>user-config.json</code>中的<code>server_port</code>，<code>password</code>等字段，具体可参见：<br>
-<a href="https://github.com/zijingteng/shadowsocksr/wiki/config.json">https://github.com/breakwa11/shadowsocks-rss/wiki/config.json</a></p>
+<a href="https://github.com/zijingteng/shadowsocksr/wiki/config.json">https://github.com/zijingteng/shadowsocksr/wiki/config.json</a></p>
 <p>运行子目录内的server.py：</p>
 <pre><code>python server.py
 </code></pre>
