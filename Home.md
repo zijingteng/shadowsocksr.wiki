@@ -1,7 +1,7 @@
 # ShadowsocksR
 
 BitTorrent Sync：BHS55LP54SO7A434QBB5Z2O6B7A45B2BX  
-主页：https://github.com/zijingteng/shadowsocksr/wiki/
+主页：https://github.com/zijingteng/shadowsocksr/wiki/<br/> 
 ZeroNet主页：[shadowsocksr.bit](http://127.0.0.1:43110/shadowsocksr.bit)  
 ShadowsocksR主要分支：[SSR C#](https://github.com/shadowsocksr/shadowsocksr-csharp), [SSR python manyuser](https://github.com/shadowsocksr/shadowsocksr/tree/manyuser), [SSR-libev](https://github.com/shadowsocksr/shadowsocksr-libev)  
 Android APP: [SSR-android]()  
