@@ -11,5 +11,5 @@ MAC APP：[ShadowsocksX-NG](https://github.com/qinyuhang/ShadowsocksX-NG/release
 其它跨平台分支：[avege](https://github.com/avege/avege), [electron-ssr](https://github.com/erguotou520/electron-ssr)  
 Docker: https://hub.docker.com/r/breakwa11/shadowsocksr/  
 发布链接：https://github.com/breakwa11/shadowsocks-rss  
-服务端配置教程：[单用户教程](https://github.com/zijingteng/shadowsocks-rss/wiki/Server-Setup) [数据库多用户教程](https://github.com/shadowsocksrr/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mysql))  
+服务端配置教程：[单用户教程](https://github.com/zijingteng/shadowsocksr/wiki/Server-Setup) [数据库多用户教程](https://github.com/shadowsocksrr/shadowsocksr/wiki/Server-Setup(manyuser-with-mysql))  
 [json版多用户教程](https://github.com/zijingteng/shadowsocksr/wiki/Server-Setup(manyuser-with-mudbjson))（仅一台服务器适用）  
